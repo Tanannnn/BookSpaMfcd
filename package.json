@@ -1,0 +1,26 @@
+{
+  "name": "bookspamfcd",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sass": "sass --watch src/scss/main.scss src/css/main.css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tanannnn/BookSpaMfcd.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Tanannnn/BookSpaMfcd/issues"
+  },
+  "homepage": "https://github.com/Tanannnn/BookSpaMfcd#readme",
+  "devDependencies": {
+    "bulma": "^1.0.4",
+    "sass": "^1.109.0"
+  }
+}

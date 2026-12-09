@@ -1,15 +1,40 @@
-import { renderOverviewPage } from "./pages/overviewPage.js";
-import { renderSearchPage } from "./pages/searchPage.js";
-import { renderCalculationPage } from "./pages/calculationPage.js";
-import { renderBooksPage } from "./pages/booksPage.js";
-import { renderContactPage } from "./pages/contactPage.js";
-import { renderNotFoundPage } from "./pages/notFoundPage.js";
+
+function renderPage(title, description) {
+    return `
+        <section class="section">
+            <div class="container">
+                <div class="box">
+                    <h1 class="title is-4">${title}</h1>
+                    <p>${description}</p>
+                </div>
+            </div>
+        </section>
+    `;
+}
 
 export const routes = {
-    "#/overview": renderOverviewPage,
-    "#/search": renderSearchPage,
-    "#/calculation": renderCalculationPage,
-    "#/books": renderBooksPage,
-    "#/contact": renderContactPage,
-    "#/404": renderNotFoundPage
+    "/overview": () => renderPage(
+        "Overview",
+        "Welcome to the overview page."
+    ),
+
+    "/search": () => renderPage(
+        "Search",
+        "Welcome to the search page."
+    ),
+
+    "/calculation": () => renderPage(
+        "Food Calculator",
+        "Welcome to the food calculator page."
+    ),
+
+    "/books": () => renderPage(
+        "Books",
+        "Welcome to the books page."
+    ),
+
+    "/contact": () => renderPage(
+        "Contact us",
+        "Welcome to the contact page."
+    )
 };
